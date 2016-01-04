@@ -104,7 +104,7 @@ let's now see the <b> pattern</b>
 
 
     //Bronze customer Extension
-    class BronzeCustomer{
+    class BronzeCustomer:Customer{
     {
        decimal Discount(decimal price){
           return price-50;
@@ -112,7 +112,7 @@ let's now see the <b> pattern</b>
     }
 
     //Gold customer Extension
-    class GoldCustomer{
+    class GoldCustomer:Customer{
      {
        decimal Discount(decimal price){
            return price-50;
@@ -124,7 +124,21 @@ let's now see the <b> pattern</b>
 <div>
  Liskov substitution principle is standing that each <b>child class</b>  should be easily replaced by parent's 
 
-so for example if we extend the customer classes with dealer one, the dealershould be able to see the discount, but not be able to get discounted value. so we can 
+so for example if we extend the customer classes with dealer one, the dealershould be able to see the discount, but not be able to get discounted value. so let's see the anti-pattern.
 </div>
+
+     //Dealercustomer Extension
+    class DealerCustomer:Customer{
+     {
+       decimal Discount(decimal price){
+           throw new Exception("access denied");
+         }    
+
+       decimal GetDiscount(){
+           return 20;
+        }
+    }
+
+ <div> so to implement Liskov principle we will extract interfaces for  both functionality <i>IAddDiscount</i> and     <i>IGetDiscount</i> </div>
 
 reference to the detailed article <a href="http://www.codeproject.com/Articles/703634/SOLID-architecture-principles-using-simple-Csharp"> Code Project
