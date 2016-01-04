@@ -25,3 +25,6 @@ let's have game in which the hero should collect coins which have different valu
 </tr>
 </table>
  
+
+External links:  <a href="http://www.codeproject.com/Articles/793623/Flyweight-Design-Pattern-Csharp">Code Project</a> 
+                 <a href="https://sourcemaking.com/design_patterns/flyweight">Source Making</a>
