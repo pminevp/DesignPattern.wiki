@@ -11,3 +11,6 @@ IRequestHandler – Abstract request handler implementation
 Concrete handlers like Cashier and Manager implement this
 Has a reference to the successor to pass the request
 Program – The main driver
+
+
+resources: http://www.codeproject.com/Articles/283346/Chain-Of-Responsibility-Design-Pattern-in-Csharp-u
