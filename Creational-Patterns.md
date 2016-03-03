@@ -1,3 +1,7 @@
+
+<b>Detailed information</b>
+***
+
 ## Factory
 ### Short Description:
 The factory method pattern is a design pattern that allows for the creation of objects without specifying the type of object that is to be created in code. A factory class contains a method that allows determination of the created type at run-time.
