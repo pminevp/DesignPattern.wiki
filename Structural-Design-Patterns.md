@@ -1,5 +1,5 @@
 ## Bridge 
-### Short Description:  
+<b> Short Description:</b>  
 > <i> Decouple an Abstraction from its implementation so the two can vary independently </i>
 <br/>
 <div style="text-align:center;"> 
