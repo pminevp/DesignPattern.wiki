@@ -14,3 +14,16 @@
 <li>Object Persistence </li>
 
 </ul>
+
+
+## Adapter 
+
+<b>Short Description: </b>
+> <i> <u>Adapts the one interface to feature interfaces or classes and are also knower  as Wrappers </u> </i> 
+<br/>
+<b> Related  Patterns </b>
+<ul>
+<li><b>Repository </b> very common to the Adapter pattern</li>
+<li> <b>Strategy</b>-if Adapter is passed by constructor to a class than that needs Strategy pattern</li>
+<li><b>Facade</b>- Adapter and Facade are both wrappers however the Facade is attempting to simplify interfaces and often wraps more than one classes while Adapter is typically wraps a single Adaptee and is not concerned with interface simplifications;</li>
+</ul>
