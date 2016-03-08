@@ -27,3 +27,17 @@
 <li> <b>Strategy</b>-if Adapter is passed by constructor to a class than that needs Strategy pattern</li>
 <li><b>Facade</b>- Adapter and Facade are both wrappers however the Facade is attempting to simplify interfaces and often wraps more than one classes while Adapter is typically wraps a single Adaptee and is not concerned with interface simplifications;</li>
 </ul>
+
+## Composite 
+<b> Short Description </b>
+> <i><u>Compose objects to tree structures to represent part-whole hierarchies.</u> </i>
+in other words it's tree-like structure that is storing in the same time leaf and other branches. 
+Also with this pattern you can easely go trough each  tree leaf without a problem.
+
+
+<b> Where to use</b>
+<ul>
+<li> Groups or collections - because with this pattern oyu can have group and single items in the same time </li>
+<li>Trees</li>
+<li>Distirbution</li>
+</ul>
