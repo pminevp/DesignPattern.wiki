@@ -41,3 +41,31 @@ Also with this pattern you can easely go trough each  tree leaf without a proble
 <li>Trees</li>
 <li>Distirbution</li>
 </ul>
+
+## Decorator
+<b> Short Description </b>
+> <i> <u>use to extend or alter the functionality in real time</u></i>
+in other words it's primary goal is to wrap objects and extend their functionalities without harming their structure
+
+<b>It allows to:</b>
+	1)  add functionality dynamically
+	2) Alternative to Sub classing -  with Decorator you can add the changes in single object and other inherit it
+	3) Flexible Design -> will provide flexible design that we allow us to extend  it support Open Close Principle;
+	
+<b>When to use:</b>	
+	1) Legacy Systems - to add new functionality without worrying of using the existing spaghetti code;
+	2) Add functionality to Control -  it is better to use decorator instead of inheritance of base class;
+	3) Sealed Classes - decorate DP is helping to add functionallity to Sealed classes
+	
+<b>main part of Decorator DP </b>
+	1) Component - it is base class for all component and base for the decorator, if we are speaking to animal classes    then this should be the animal base;
+	2) Concrete component - this is the object of current component implementation ;
+	3) Decorator - is base class for all concrete decorators  it's inheriting  from base component  so he can extend our concrete components, it'll store instance of component;
+	4) Concrete Decorator - it's current  implementation of decorator
+	
+<b>Consequences</b>
+	1) Original Object is unaware of any decorations-
+	2) There is no  one big feature-land  class with all the option in it
+	3) Decorations can be composed together in  a mix and match fashion
+	4) Can increase complexity of code 
+
