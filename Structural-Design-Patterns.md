@@ -131,5 +131,13 @@ A smart proxy interposes additional actions when an object is accessed. Typical 
 Counting the number of references to the real object so that it can be freed automatically when there are no more references (aka smart pointer),
 <br/>
 <b>Structure</b>
+By defining a Subject interface, the presence of the Proxy object standing in place of the RealSubject is transparent to the client.
 <div><img src="https://sourcemaking.com/files/v2/content/patterns/Proxy1-2x.png" alt="Proxy scheme" style="width:23em;"></div>
+<b>Rules of thumb</b>
+<ul>
+<li>Adapter provides a different interface to its subject. Proxy provides the same interface. Decorator provides an enhanced interface.</li>
+<li>Decorator and Proxy have different purposes but similar structures. Both describe how to provide a level of indirection to another object, and the implementations keep a reference to the object to which they forward requests.
+</li>
+</ul>
 
+<a href="https://sourcemaking.com/design_patterns/proxy">Source </a>
