@@ -90,5 +90,17 @@ Façade is Dp that can provide single Interface from which we can access entire 
 <li><b>Data Access </b>-  wrap  the whole process instead of calling each methods;</li>
 <li><b>File and IO </b> - there are many  options that are available when we are streaming however the major classes are wrappers which provide simplicity </li>
 </ul>	 
-	 
+
+
+##Flyweight 
+<b>Short Description </b>
+> <i> <u> this is pattern provides single object to multiple contexts</u></i>
+ A flyweight is an object that minimizes memory use by sharing as much data as possible with other similar objects; it is a way to use objects in large numbers when a simple repeated representation would use an unacceptable amount of memory. Often some parts of the object state can be shared, and it is common practice to hold them in external data structures and pass them to the flyweight objects temporarily when they are used.
+
+<b>Problems that solves:</b>
+<ul>
+<li>Reduce Storage costs for large number of objects</li>
+<li>Share object to be used in multiple contexts simultaneuusly </li>
+<li> Retain object oriented granualarity and flexability</li>
+</ul>
  
