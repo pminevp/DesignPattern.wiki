@@ -71,3 +71,24 @@ in other words it's primary goal is to wrap objects and extend their functionali
 	3) Decorations can be composed together in  a mix and match fashion
 	4) Can increase complexity of code 
 
+##Facade
+<b>Short Description </b>
+> <i> <u>  A single class that represents an entire subsystem</u></i>
+Façade is Dp that can provide single Interface from which we can access entire subsystem or api, 
+
+
+<b>Structure</b>
+<p> façade is separated between </p>
+<ul>
+<li><b>Caller</b> - façade that call the needed api methods;</li>
+<li><b>API  methods </b>- methods that needs to be called;</li>
+<li> </li>
+</ul>	 
+ 
+<b>Know Uses </b>
+<ul>
+<li><b>Data Access </b>-  wrap  the whole process instead of calling each methods;</li>
+<li><b>File and IO </b> - there are many  options that are available when we are streaming however the major classes are wrappers which provide simplicity </li>
+</ul>	 
+	 
+ 
