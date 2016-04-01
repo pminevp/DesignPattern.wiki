@@ -59,10 +59,10 @@ in other words it's primary goal is to wrap objects and extend their functionali
 	
 <b>main part of Decorator DP </b>
 <ul>
-<li> Component - it is base class for all component and base for the decorator, if we are speaking to animal classes    then this should be the animal base;</li>
-<li>Concrete component - this is the object of current component implementation ;</li>
-<li>Decorator - is base class for all concrete decorators  it's inheriting  from base component  so he can extend our concrete components, it'll store instance of component; </li>
-<li> Concrete Decorator - it's current  implementation of decorator</li>
+<li><b>Component</b> - it is base class for all component and base for the decorator, if we are speaking to animal classes    then this should be the animal base;</li>
+<li><b>Concrete component</b>  - this is the object of current component implementation ;</li>
+<li><b>Decorator</b>  - is base class for all concrete decorators  it's inheriting  from base component  so he can extend our concrete components, it'll store instance of component; </li>
+<li> <b>Concrete Decorator</b>  - it's current  implementation of decorator</li>
 </ul>
 	 
 <b>Consequences</b>
