@@ -14,3 +14,15 @@ Program – The main driver
 
 
 resources: http://www.codeproject.com/Articles/283346/Chain-Of-Responsibility-Design-Pattern-in-Csharp-u
+
+
+##Command 
+
+><i><b>Description:</b> Encapsulate a command request as an object In other words</i>
+
+<b>Intent </b>
+	<p> Represent an Action as an object </p>
+	<p>Decouple clients that execute the command from the details and dependencies of the command logic </p>
+        <p>Enables delayed execution</p>
+
+ 
